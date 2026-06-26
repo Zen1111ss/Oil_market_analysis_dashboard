@@ -1,0 +1,2490 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.25.1210.1815                               -->
+<workbook original-version='18.1' source-build='2025.3.1 (20253.25.1210.1815)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='final_tableau_dashboard_dataset(in)' inline='true' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='final_tableau_dashboard_dataset(in)' name='textscan.0y5sd4v0hio04w1esu3g01nhpcfe'>
+            <connection class='textscan' directory='C:/Users/drsub/Documents/Oil_Market_Analysis_dashboard/data' filename='final_tableau_dashboard_dataset(in).csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0y5sd4v0hio04w1esu3g01nhpcfe' name='final_tableau_dashboard_dataset(in).csv' table='[final_tableau_dashboard_dataset(in)#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='date' ordinal='0' />
+            <column datatype='real' name='BP_close' ordinal='1' />
+            <column datatype='real' name='Brent_close' ordinal='2' />
+            <column datatype='real' name='WTI_close' ordinal='3' />
+            <column datatype='real' name='CVX_close' ordinal='4' />
+            <column datatype='real' name='SHEL_close' ordinal='5' />
+            <column datatype='real' name='TTE_close' ordinal='6' />
+            <column datatype='real' name='XOM_close' ordinal='7' />
+            <column datatype='real' name='BP_return' ordinal='8' />
+            <column datatype='real' name='Brent_return' ordinal='9' />
+            <column datatype='real' name='WTI_return' ordinal='10' />
+            <column datatype='real' name='CVX_return' ordinal='11' />
+            <column datatype='real' name='SHEL_return' ordinal='12' />
+            <column datatype='real' name='TTE_return' ordinal='13' />
+            <column datatype='real' name='XOM_return' ordinal='14' />
+            <column datatype='integer' name='Market Fundamentals' ordinal='15' />
+            <column datatype='integer' name='Military Conflict' ordinal='16' />
+            <column datatype='integer' name='OPEC Policy' ordinal='17' />
+            <column datatype='integer' name='Price Movement' ordinal='18' />
+            <column datatype='integer' name='Sanctions' ordinal='19' />
+            <column datatype='integer' name='Shipping Disruption' ordinal='20' />
+            <column datatype='integer' name='total_events' ordinal='21' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BP_close</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BP_close]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>BP_close</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Brent_close</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Brent_close]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>Brent_close</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>WTI_close</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[WTI_close]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>WTI_close</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CVX_close</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CVX_close]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>CVX_close</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SHEL_close</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[SHEL_close]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>SHEL_close</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TTE_close</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TTE_close]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>TTE_close</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>XOM_close</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[XOM_close]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>XOM_close</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>BP_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[BP_return]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>BP_return</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Brent_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Brent_return]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>Brent_return</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>WTI_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[WTI_return]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>WTI_return</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CVX_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CVX_return]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>CVX_return</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SHEL_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[SHEL_return]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>SHEL_return</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TTE_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TTE_return]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>TTE_return</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>XOM_return</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[XOM_return]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>XOM_return</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Market Fundamentals</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Market Fundamentals]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>Market Fundamentals</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Military Conflict</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Military Conflict]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>Military Conflict</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OPEC Policy</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[OPEC Policy]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>OPEC Policy</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Price Movement</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Price Movement]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>Price Movement</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sanctions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Sanctions]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>Sanctions</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Shipping Disruption</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Shipping Disruption]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>Shipping Disruption</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_events</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_events]</local-name>
+            <parent-name>[final_tableau_dashboard_dataset(in).csv]</parent-name>
+            <remote-alias>total_events</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='BP close' datatype='real' name='[BP_close]' role='measure' type='quantitative' />
+      <column caption='BP return' datatype='real' name='[BP_return]' role='measure' type='quantitative' />
+      <column caption='Brent Crude' datatype='real' name='[Brent_close]' role='measure' type='quantitative' />
+      <column caption='Brent return' datatype='real' name='[Brent_return]' role='measure' type='quantitative' />
+      <column caption='CVX close' datatype='real' name='[CVX_close]' role='measure' type='quantitative' />
+      <column caption='CVX return' datatype='real' name='[CVX_return]' role='measure' type='quantitative' />
+      <column caption='Event_Intensity_Score' datatype='integer' name='[Calculation_0210020340080640]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='([Military Conflict] * 5)&#13;&#10;+&#13;&#10;([Shipping Disruption] * 4)&#13;&#10;+&#13;&#10;([OPEC Policy] * 4)&#13;&#10;+&#13;&#10;([Sanctions] * 3)&#13;&#10;+&#13;&#10;([Market Fundamentals] * 2)&#13;&#10;+&#13;&#10;([Price Movement] * 1)' />
+      </column>
+      <column caption='Has Event Data' datatype='string' name='[Calculation_0210020340232193]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [total_events] &gt; 0 THEN &quot;Event Period&quot;&#13;&#10;ELSE &quot;No Event Data&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Absolute WTI Return' datatype='real' name='[Calculation_0210020340342786]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='ABS([WTI_return])' />
+      </column>
+      <column caption='Average Energy Stock Return' datatype='real' name='[Calculation_0210020340436995]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='([XOM_return] + [CVX_return] + [BP_return] + [SHEL_return] + [TTE_return]) / 5' />
+      </column>
+      <column aggregation='Sum' caption='Weighted Event Score' datatype='integer' name='[Calculation_0210020359221252]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='5*[Military Conflict]&#13;&#10;+5*[Shipping Disruption]&#13;&#10;+4*[OPEC Policy]&#13;&#10;+4*[Sanctions]&#13;&#10;+2*[Market Fundamentals]&#13;&#10;+1*[Price Movement]' />
+      </column>
+      <column caption='WTI volatility' datatype='real' name='[Calculation_0210020359602182]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='ABS([WTI_return])' />
+      </column>
+      <column caption='Dominant Event Type' datatype='string' name='[Calculation_0210020362162183]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Military Conflict] &gt;= [OPEC Policy]&#13;&#10;AND [Military Conflict] &gt;= [Sanctions]&#13;&#10;AND [Military Conflict] &gt;= [Shipping Disruption]&#13;&#10;THEN &quot;Military Conflict&quot;&#13;&#10;&#13;&#10;ELSEIF [OPEC Policy] &gt;= [Sanctions]&#13;&#10;AND [OPEC Policy] &gt;= [Shipping Disruption]&#13;&#10;THEN &quot;OPEC Policy&quot;&#13;&#10;&#13;&#10;ELSEIF [Sanctions] &gt;= [Shipping Disruption]&#13;&#10;THEN &quot;Sanctions&quot;&#13;&#10;&#13;&#10;ELSE &quot;Shipping Disruption&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Peak Event Day' datatype='string' name='[Calculation_0210020593020936]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Calculation_0210020359221252] = 156 THEN&#13;&#10;STR([date])&#13;&#10;END' />
+      </column>
+      <column caption='Largest WTI Move Label' datatype='string' name='[Calculation_1154226347823104]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;20-May-2026&quot; + CHAR(10) +&#13;&#10;&quot;-8.8%&quot; + CHAR(10)' />
+      </column>
+      <column caption='Peak Event Days' datatype='string' name='[Calculation_1154226522013697]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;03-Jun-2026&quot; + CHAR(10) +&#13;&#10;&quot;12-Jun-2026&quot;' />
+      </column>
+      <column datatype='integer' name='[Market Fundamentals]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Military Conflict]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[OPEC Policy]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Price Movement]' role='measure' type='quantitative' />
+      <column caption='SHEL close' datatype='real' name='[SHEL_close]' role='measure' type='quantitative' />
+      <column caption='SHEL return' datatype='real' name='[SHEL_return]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Sanctions]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Shipping Disruption]' role='measure' type='quantitative' />
+      <column caption='TTE close' datatype='real' name='[TTE_close]' role='measure' type='quantitative' />
+      <column caption='TTE return' datatype='real' name='[TTE_return]' role='measure' type='quantitative' />
+      <column caption='WTI Crude' datatype='real' name='[WTI_close]' role='measure' type='quantitative' />
+      <column caption='WTI  return' datatype='real' name='[WTI_return]' role='measure' type='quantitative' />
+      <column caption='XOM close' datatype='real' name='[XOM_close]' role='measure' type='quantitative' />
+      <column caption='XOM return' datatype='real' name='[XOM_return]' role='measure' type='quantitative' />
+      <column caption='final_tableau_dashboard_dataset(in).csv' datatype='table' name='[__tableau_internal_object_id__].[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]' role='measure' type='quantitative' />
+      <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+      <column caption='Total Events' datatype='integer' name='[total_events]' role='measure' type='quantitative' />
+      <column-instance column='[__tableau_internal_object_id__].[final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0210020359221252]' derivation='Avg' name='[avg:Calculation_0210020359221252:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[total_events]' derivation='Avg' name='[avg:total_events:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[total_events]' derivation='CountD' name='[ctd:total_events:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0210020340342786]' derivation='Max' name='[max:Calculation_0210020340342786:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0210020362162183]' derivation='None' name='[none:Calculation_0210020362162183:nk]' pivot='key' type='nominal' />
+      <column-instance column='[BP_close]' derivation='Sum' name='[sum:BP_close:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[BP_return]' derivation='Sum' name='[sum:BP_return:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Brent_close]' derivation='Sum' name='[sum:Brent_close:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Brent_return]' derivation='Sum' name='[sum:Brent_return:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[CVX_close]' derivation='Sum' name='[sum:CVX_close:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[CVX_return]' derivation='Sum' name='[sum:CVX_return:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0210020340080640]' derivation='Sum' name='[sum:Calculation_0210020340080640:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0210020340342786]' derivation='Sum' name='[sum:Calculation_0210020340342786:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0210020340436995]' derivation='Sum' name='[sum:Calculation_0210020340436995:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0210020359221252]' derivation='Sum' name='[sum:Calculation_0210020359221252:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0210020359602182]' derivation='Sum' name='[sum:Calculation_0210020359602182:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Market Fundamentals]' derivation='Sum' name='[sum:Market Fundamentals:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Military Conflict]' derivation='Sum' name='[sum:Military Conflict:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[OPEC Policy]' derivation='Sum' name='[sum:OPEC Policy:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Price Movement]' derivation='Sum' name='[sum:Price Movement:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[SHEL_close]' derivation='Sum' name='[sum:SHEL_close:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[SHEL_return]' derivation='Sum' name='[sum:SHEL_return:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Sanctions]' derivation='Sum' name='[sum:Sanctions:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Shipping Disruption]' derivation='Sum' name='[sum:Shipping Disruption:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[TTE_close]' derivation='Sum' name='[sum:TTE_close:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[TTE_return]' derivation='Sum' name='[sum:TTE_return:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[WTI_close]' derivation='Sum' name='[sum:WTI_close:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[WTI_return]' derivation='Sum' name='[sum:WTI_return:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[XOM_close]' derivation='Sum' name='[sum:XOM_close:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[XOM_return]' derivation='Sum' name='[sum:XOM_return:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[total_events]' derivation='Sum' name='[sum:total_events:qk]' pivot='key' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' palette='brown_10_0' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[max:Calculation_0210020340342786:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020340342786:qk]&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Brent_return:qk]&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:XOM_close:qk]&quot;</bucket>
+            </map>
+            <map to='#9f3632'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Military Conflict:qk]&quot;</bucket>
+            </map>
+            <map to='#9f3632'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:WTI_close:qk]&quot;</bucket>
+            </map>
+            <map to='#9f3632'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:WTI_return:qk]&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:TTE_close:qk]&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359602182:qk]&quot;</bucket>
+            </map>
+            <map to='#bd603b'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:OPEC Policy:qk]&quot;</bucket>
+            </map>
+            <map to='#ce8451'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Shipping Disruption:qk]&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:SHEL_close:qk]&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:TTE_return:qk]&quot;</bucket>
+            </map>
+            <map to='#d38c54'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020340436995:qk]&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:XOM_return:qk]&quot;</bucket>
+            </map>
+            <map to='#de9d5a'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Sanctions:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[avg:Calculation_0210020359221252:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[avg:total_events:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[ctd:total_events:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020362162183:nk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359221252:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]&quot;</bucket>
+            </map>
+            <map to='#eac085'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Price Movement:qk]&quot;</bucket>
+            </map>
+            <map to='#eedbbd'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Brent_close:qk]&quot;</bucket>
+            </map>
+            <map to='#eedbbd'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Market Fundamentals:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[__tableau_internal_object_id__].[cnt:final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:BP_close:qk]&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:SHEL_return:qk]&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:BP_return:qk]&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020340080640:qk]&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:CVX_close:qk]&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:CVX_return:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Calculation_0210020362162183:nk]' type='palette'>
+            <map to='#9f3632'>
+              <bucket>&quot;Military Conflict&quot;</bucket>
+            </map>
+            <map to='#c47247'>
+              <bucket>&quot;OPEC Policy&quot;</bucket>
+            </map>
+            <map to='#e5ae6c'>
+              <bucket>&quot;Shipping Disruption&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Germany&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='final_tableau_dashboard_dataset(in).csv' id='final_tableau_dashboard_dataset(in).csv_97D81C9D89CD46BDB6CB12270759BCF0'>
+            <properties context=''>
+              <relation connection='textscan.0y5sd4v0hio04w1esu3g01nhpcfe' name='final_tableau_dashboard_dataset(in).csv' table='[final_tableau_dashboard_dataset(in)#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='date' ordinal='0' />
+                  <column datatype='real' name='BP_close' ordinal='1' />
+                  <column datatype='real' name='Brent_close' ordinal='2' />
+                  <column datatype='real' name='WTI_close' ordinal='3' />
+                  <column datatype='real' name='CVX_close' ordinal='4' />
+                  <column datatype='real' name='SHEL_close' ordinal='5' />
+                  <column datatype='real' name='TTE_close' ordinal='6' />
+                  <column datatype='real' name='XOM_close' ordinal='7' />
+                  <column datatype='real' name='BP_return' ordinal='8' />
+                  <column datatype='real' name='Brent_return' ordinal='9' />
+                  <column datatype='real' name='WTI_return' ordinal='10' />
+                  <column datatype='real' name='CVX_return' ordinal='11' />
+                  <column datatype='real' name='SHEL_return' ordinal='12' />
+                  <column datatype='real' name='TTE_return' ordinal='13' />
+                  <column datatype='real' name='XOM_return' ordinal='14' />
+                  <column datatype='integer' name='Market Fundamentals' ordinal='15' />
+                  <column datatype='integer' name='Military Conflict' ordinal='16' />
+                  <column datatype='integer' name='OPEC Policy' ordinal='17' />
+                  <column datatype='integer' name='Price Movement' ordinal='18' />
+                  <column datatype='integer' name='Sanctions' ordinal='19' />
+                  <column datatype='integer' name='Shipping Disruption' ordinal='20' />
+                  <column datatype='integer' name='total_events' ordinal='21' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+      <datasources>
+        <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+        <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+        <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+      </datasource-dependencies>
+      <filter class='quantitative' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]' included-values='in-range'>
+        <min>#2026-05-01#</min>
+        <max>#2026-06-17#</max>
+        <target field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Sheet 10'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Benton Sans SemiDemi' fontsize='12'>Peak Event Score in Single Day</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column aggregation='Sum' caption='Weighted Event Score' datatype='integer' name='[Calculation_0210020359221252]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='5*[Military Conflict]&#13;&#10;+5*[Shipping Disruption]&#13;&#10;+4*[OPEC Policy]&#13;&#10;+4*[Sanctions]&#13;&#10;+2*[Market Fundamentals]&#13;&#10;+1*[Price Movement]' />
+            </column>
+            <column datatype='integer' name='[Market Fundamentals]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Military Conflict]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[OPEC Policy]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Price Movement]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Sanctions]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Shipping Disruption]' role='measure' type='quantitative' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0210020359221252]' derivation='Max' name='[max:Calculation_0210020359221252:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='left' />
+            <format attr='color' data-class='subtotal' value='#ffffff' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='14' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[max:Calculation_0210020359221252:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{3CB5B544-AD6B-45E5-99E6-9F25B9964A58}' />
+    </worksheet>
+    <worksheet name='Sheet 11'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='12'>High Abs. WTI Move in Single Day</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column caption='Largest WTI Move Label' datatype='string' name='[Calculation_1154226347823104]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;20-May-2026&quot; + CHAR(10) +&#13;&#10;&quot;-8.8%&quot; + CHAR(10)' />
+            </column>
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_1154226347823104]' derivation='None' name='[none:Calculation_1154226347823104:nk]' pivot='key' type='nominal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='left' />
+            <format attr='width' value='763' />
+            <format attr='height' value='83' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' scope='rows' value='left' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='14' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_1154226347823104:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{652F3ADF-C9DE-4F16-9AF6-AA96F577AE8E}' />
+    </worksheet>
+    <worksheet name='Sheet 13'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Benton Sans SemiDemi' fontsize='12'>Most Common Event</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column aggregation='Sum' caption='Weighted Event Score' datatype='integer' name='[Calculation_0210020359221252]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='5*[Military Conflict]&#13;&#10;+5*[Shipping Disruption]&#13;&#10;+4*[OPEC Policy]&#13;&#10;+4*[Sanctions]&#13;&#10;+2*[Market Fundamentals]&#13;&#10;+1*[Price Movement]' />
+            </column>
+            <column caption='Dominant Event Type' datatype='string' name='[Calculation_0210020362162183]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Military Conflict] &gt;= [OPEC Policy]&#13;&#10;AND [Military Conflict] &gt;= [Sanctions]&#13;&#10;AND [Military Conflict] &gt;= [Shipping Disruption]&#13;&#10;THEN &quot;Military Conflict&quot;&#13;&#10;&#13;&#10;ELSEIF [OPEC Policy] &gt;= [Sanctions]&#13;&#10;AND [OPEC Policy] &gt;= [Shipping Disruption]&#13;&#10;THEN &quot;OPEC Policy&quot;&#13;&#10;&#13;&#10;ELSEIF [Sanctions] &gt;= [Shipping Disruption]&#13;&#10;THEN &quot;Sanctions&quot;&#13;&#10;&#13;&#10;ELSE &quot;Shipping Disruption&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='integer' name='[Market Fundamentals]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Military Conflict]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[OPEC Policy]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Price Movement]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Sanctions]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Shipping Disruption]' role='measure' type='quantitative' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0210020359221252]' derivation='None' name='[none:Calculation_0210020359221252:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calculation_0210020362162183]' derivation='None' name='[none:Calculation_0210020362162183:nk]' pivot='key' type='nominal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020359221252:ok]'>
+            <groupfilter function='member' level='[none:Calculation_0210020359221252:ok]' member='156' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020359221252:ok]</column>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='605' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020359221252:ok]' value='256' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='14' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020362162183:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{8E2CFD37-5D45-417E-990F-5D33BE640843}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>WTI vs Brent Price Trend</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column caption='Brent Crude' datatype='real' name='[Brent_close]' role='measure' type='quantitative' />
+            <column caption='WTI Crude' datatype='real' name='[WTI_close]' role='measure' type='quantitative' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Brent_close]' derivation='Sum' name='[sum:Brent_close:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[WTI_close]' derivation='Sum' name='[sum:WTI_close:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]'>
+            <groupfilter function='union' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Brent_close:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:WTI_close:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]' scope='rows' value='Price' />
+            <format attr='stroke-color' value='#00000044' />
+            <format attr='tick-color' value='#00000084' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]' value='c&quot;$&quot;#,##0.00;(&quot;$&quot;#,##0.00)' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-color' value='#000000' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-pattern-only' value='solid' />
+            <format attr='stroke-color' value='#0000001d' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <format attr='stroke-size' scope='rows' value='1' />
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#000000' />
+            <format attr='line-pattern-only' value='solid' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-mode' value='range' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='line-pattern-only' value='solid' />
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]</rows>
+        <cols>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</cols>
+      </table>
+      <simple-id uuid='{7F8D036F-E24E-47C8-B30D-E05604B3EBE8}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Oil News Events by Category</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column caption='Has Event Data' datatype='string' name='[Calculation_0210020340232193]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [total_events] &gt; 0 THEN &quot;Event Period&quot;&#13;&#10;ELSE &quot;No Event Data&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='integer' name='[Market Fundamentals]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Military Conflict]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[OPEC Policy]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Price Movement]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Sanctions]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Shipping Disruption]' role='measure' type='quantitative' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0210020340232193]' derivation='None' name='[none:Calculation_0210020340232193:nk]' pivot='key' type='nominal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Market Fundamentals]' derivation='Sum' name='[sum:Market Fundamentals:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Military Conflict]' derivation='Sum' name='[sum:Military Conflict:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[OPEC Policy]' derivation='Sum' name='[sum:OPEC Policy:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Price Movement]' derivation='Sum' name='[sum:Price Movement:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Sanctions]' derivation='Sum' name='[sum:Sanctions:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Shipping Disruption]' derivation='Sum' name='[sum:Shipping Disruption:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Events' datatype='integer' name='[total_events]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Market Fundamentals:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Military Conflict:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:OPEC Policy:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Price Movement:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Sanctions:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Shipping Disruption:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020340232193:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0210020340232193:nk]' member='&quot;Event Period&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]</column>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020340232193:nk]</column>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]' scope='rows' value='Number of Events' />
+            <format attr='tick-color' value='#000000' />
+            <format attr='stroke-color' value='#00000046' />
+            <format attr='height' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]' value='32' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Market Fundamentals:qk]' value='n#,##0;-#,##0' />
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Military Conflict:qk]' value='n#,##0;-#,##0' />
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:OPEC Policy:qk]' value='n#,##0;-#,##0' />
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Price Movement:qk]' value='n#,##0;-#,##0' />
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Sanctions:qk]' value='n#,##0;-#,##0' />
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Shipping Disruption:qk]' value='n#,##0;-#,##0' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]' value='n#,##0;-#,##0' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' scope='rows' value='#0000001d' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' value='Market Events'>
+              <formatted-text>
+                <run bold='true'>Market Events</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]</rows>
+        <cols>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</cols>
+      </table>
+      <simple-id uuid='{C8C99D16-7AC4-4736-9DF9-F0F8AF3D06E0}' />
+    </worksheet>
+    <worksheet name='Sheet 3 (2)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Daily Oil Market Event Volume</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_events]' derivation='Sum' name='[sum:total_events:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Events' datatype='integer' name='[total_events]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:ok]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:date:ok]' />
+              <groupfilter function='union'>
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-01#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-04#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-05#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-06#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-07#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-08#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-11#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-12#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-13#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-14#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-05-15#' />
+                <groupfilter function='member' level='[none:date:ok]' member='#2026-06-17#' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:ok]</column>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' scope='rows' value='Daily Oil News Articles' />
+            <format attr='title' class='1' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' scope='rows' value='Daily Oil News Articles' />
+            <encoding attr='space' class='1' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' field-type='quantitative' fold='true' max='33' min='0' range-type='fixed' scope='rows' synchronized='true' type='space' />
+            <format attr='display' class='1' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' scope='rows' value='false' />
+            <encoding attr='space' class='0' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]' field-type='quantitative' max='#2026-06-15#' min='#2026-05-16#' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' field-type='quantitative' max='33' min='0' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' scope='rows' value='#0000002f' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-mode' value='range' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='1151' />
+                <format attr='maxwidth' value='1151' />
+                <format attr='minheight' value='315' />
+                <format attr='maxheight' value='315' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-mode' value='range' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#c44b1b' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' y-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-mode' value='range' />
+                <format attr='mark-color' value='#d79d15' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk] + [federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk])</rows>
+        <cols>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</cols>
+      </table>
+      <simple-id uuid='{4DD04400-00C7-449E-A738-0B101C34D026}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Most Frequent Event Types</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column datatype='integer' name='[Market Fundamentals]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Military Conflict]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[OPEC Policy]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Price Movement]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Sanctions]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Shipping Disruption]' role='measure' type='quantitative' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Market Fundamentals]' derivation='Sum' name='[sum:Market Fundamentals:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Military Conflict]' derivation='Sum' name='[sum:Military Conflict:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[OPEC Policy]' derivation='Sum' name='[sum:OPEC Policy:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Price Movement]' derivation='Sum' name='[sum:Price Movement:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Sanctions]' derivation='Sum' name='[sum:Sanctions:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Shipping Disruption]' derivation='Sum' name='[sum:Shipping Disruption:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Military Conflict:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Price Movement:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:OPEC Policy:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Shipping Disruption:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Sanctions:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Market Fundamentals:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Military Conflict:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Price Movement:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:OPEC Policy:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Shipping Disruption:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Sanctions:qk]&quot;</bucket>
+              <bucket>&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Market Fundamentals:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]</column>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='stroke-color' value='#0000004e' />
+            <format attr='tick-color' value='#000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' value='44' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-color' scope='rows' value='#00000025' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#d79d15' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]</rows>
+        <cols>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]</cols>
+      </table>
+      <simple-id uuid='{8ADDE5FE-67A3-4C1E-AF0A-9641CAD4203A}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Event Impact vs WTI Volatility</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>Higher event intensity does not always result in larger oil price</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>movements, but the highest volatility observations generally occur</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>during periods of elevated geopolitical activity.</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column aggregation='Sum' caption='Weighted Event Score' datatype='integer' name='[Calculation_0210020359221252]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='5*[Military Conflict]&#13;&#10;+5*[Shipping Disruption]&#13;&#10;+4*[OPEC Policy]&#13;&#10;+4*[Sanctions]&#13;&#10;+2*[Market Fundamentals]&#13;&#10;+1*[Price Movement]' />
+            </column>
+            <column caption='WTI volatility' datatype='real' name='[Calculation_0210020359602182]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ABS([WTI_return])' />
+            </column>
+            <column caption='Dominant Event Type' datatype='string' name='[Calculation_0210020362162183]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Military Conflict] &gt;= [OPEC Policy]&#13;&#10;AND [Military Conflict] &gt;= [Sanctions]&#13;&#10;AND [Military Conflict] &gt;= [Shipping Disruption]&#13;&#10;THEN &quot;Military Conflict&quot;&#13;&#10;&#13;&#10;ELSEIF [OPEC Policy] &gt;= [Sanctions]&#13;&#10;AND [OPEC Policy] &gt;= [Shipping Disruption]&#13;&#10;THEN &quot;OPEC Policy&quot;&#13;&#10;&#13;&#10;ELSEIF [Sanctions] &gt;= [Shipping Disruption]&#13;&#10;THEN &quot;Sanctions&quot;&#13;&#10;&#13;&#10;ELSE &quot;Shipping Disruption&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='integer' name='[Market Fundamentals]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Military Conflict]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[OPEC Policy]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Price Movement]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Sanctions]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Shipping Disruption]' role='measure' type='quantitative' />
+            <column caption='WTI  return' datatype='real' name='[WTI_return]' role='measure' type='quantitative' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0210020362162183]' derivation='None' name='[none:Calculation_0210020362162183:nk]' pivot='key' type='nominal' />
+            <column-instance column='[WTI_return]' derivation='None' name='[none:WTI_return:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0210020359221252]' derivation='Sum' name='[sum:Calculation_0210020359221252:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0210020359602182]' derivation='Sum' name='[sum:Calculation_0210020359602182:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Market Fundamentals]' derivation='Sum' name='[sum:Market Fundamentals:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Military Conflict]' derivation='Sum' name='[sum:Military Conflict:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[OPEC Policy]' derivation='Sum' name='[sum:OPEC Policy:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Price Movement]' derivation='Sum' name='[sum:Price Movement:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Sanctions]' derivation='Sum' name='[sum:Sanctions:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Shipping Disruption]' derivation='Sum' name='[sum:Shipping Disruption:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_events]' derivation='Sum' name='[sum:total_events:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Events' datatype='integer' name='[total_events]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:WTI_return:ok]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-8.8243433269999993' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-7.0304048579999998' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-5.820429657' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-5.5490458179999997' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-4.8656896639999996' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-3.899644425' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-3.3954063529999998' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-3.2265441350000001' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-3.103515759' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-2.8053821189999999' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-2.6870163109999998' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-2.5769185009999998' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-1.9438261959999998' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-1.732284465' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-1.135255098' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-0.81907508699999998' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='-0.28397588099999999' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='0.148486964' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='0.248084371' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='0.25947068400000001' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='0.433917408' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='0.64339270800000004' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='0.83941034699999995' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='1.7361093859999999' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='2.0748320800000002' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='2.410403643' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='2.7771972090000001' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='3.0734258670000001' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='4.1908846979999996' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='4.2008501300000001' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='4.3947377090000002' />
+              <groupfilter function='member' level='[none:WTI_return:ok]' member='5.4945089490000001' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:WTI_return:ok]</column>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='false' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359602182:qk]' scope='rows' value='WTI Volatility (%)' />
+            <format attr='title' class='0' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359221252:qk]' scope='cols' value='Weighted Event Impact Score' />
+            <format attr='stroke-color' value='#00000037' />
+            <format attr='tick-color' value='#000000' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:WTI_return:ok]' value='n#,##0.0&quot;%&quot;;-#,##0.0&quot;%&quot;' />
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359602182:qk]' value='n#,##0.0&quot;%&quot;;-#,##0.0&quot;%&quot;' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline1' value='#00000000' />
+            <format attr='fill-below' id='refline1' value='#00000000' />
+            <format attr='line-visibility' id='refline1' value='on' />
+            <format attr='line-pattern-only' id='refline1' value='dashed' />
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='line-visibility' id='refline0' value='on' />
+            <format attr='line-pattern-only' id='refline0' value='dashed' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' scope='rows' value='#0000003e' />
+            <format attr='stroke-color' scope='cols' value='#00000025' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' scope='rows' value='#000000' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020362162183:nk]' />
+              <size column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' />
+              <lod column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]' />
+              <lod column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' />
+              <tooltip column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Military Conflict:qk]' />
+              <tooltip column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Sanctions:qk]' />
+              <tooltip column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:OPEC Policy:qk]' />
+              <tooltip column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Shipping Disruption:qk]' />
+              <tooltip column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Market Fundamentals:qk]' />
+              <tooltip column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Price Movement:qk]' />
+            </encodings>
+            <reference-line axis-column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359221252:qk]' enable-instant-analytics='true' formula='average' id='refline0' label='Avg Impact Score' label-type='custom' probability='95' scope='per-table' value-column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359221252:qk]' z-order='1' />
+            <reference-line axis-column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359602182:qk]' enable-instant-analytics='true' formula='average' id='refline1' label='Average Volatility' label-type='custom' probability='95' scope='per-table' value-column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359602182:qk]' z-order='2' />
+          </pane>
+        </panes>
+        <rows>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359602182:qk]</rows>
+        <cols>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020359221252:qk]</cols>
+      </table>
+      <simple-id uuid='{F8EAF237-8CD9-478C-AB1B-D015B67ADD88}' />
+    </worksheet>
+    <worksheet name='Sheet 7'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Oil Prices and Energy Stocks Move Together</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column caption='BP return' datatype='real' name='[BP_return]' role='measure' type='quantitative' />
+            <column caption='CVX return' datatype='real' name='[CVX_return]' role='measure' type='quantitative' />
+            <column caption='Has Event Data' datatype='string' name='[Calculation_0210020340232193]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [total_events] &gt; 0 THEN &quot;Event Period&quot;&#13;&#10;ELSE &quot;No Event Data&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Average Energy Stock Return' datatype='real' name='[Calculation_0210020340436995]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='([XOM_return] + [CVX_return] + [BP_return] + [SHEL_return] + [TTE_return]) / 5' />
+            </column>
+            <column caption='SHEL return' datatype='real' name='[SHEL_return]' role='measure' type='quantitative' />
+            <column caption='TTE return' datatype='real' name='[TTE_return]' role='measure' type='quantitative' />
+            <column caption='WTI  return' datatype='real' name='[WTI_return]' role='measure' type='quantitative' />
+            <column caption='XOM return' datatype='real' name='[XOM_return]' role='measure' type='quantitative' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0210020340232193]' derivation='None' name='[none:Calculation_0210020340232193:nk]' pivot='key' type='nominal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0210020340436995]' derivation='Sum' name='[sum:Calculation_0210020340436995:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[WTI_return]' derivation='Sum' name='[sum:WTI_return:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Events' datatype='integer' name='[total_events]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020340436995:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:WTI_return:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020340232193:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0210020340232193:nk]' member='&quot;Event Period&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]</column>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020340232193:nk]</column>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='stroke-color' value='#00000049' />
+            <format attr='tick-color' value='#00000044' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:Calculation_0210020340436995:qk]' value='n#,##0.00&quot;%&quot;;-#,##0.00&quot;%&quot;' />
+            <format attr='text-format' field='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:WTI_return:qk]' value='n#,##0.00&quot;%&quot;;-#,##0.00&quot;%&quot;' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='line-visibility' id='refline0' value='on' />
+            <format attr='line-pattern-only' id='refline0' value='dashed' />
+            <format attr='text-format' id='refline0' value='n#,##0.00&quot;%&quot;;-#,##0.00&quot;%&quot;' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' scope='rows' value='#0000003e' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' />
+              <lod column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' />
+            </encodings>
+            <reference-line axis-column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]' enable-instant-analytics='false' formula='average' id='refline0' label='Average Return' label-type='custom' probability='95' scope='per-table' value-column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]' z-order='1' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-mode' value='range' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[Multiple Values]</rows>
+        <cols>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</cols>
+      </table>
+      <simple-id uuid='{2BAC0E33-7AD8-4507-A501-2B2B3A8E9D9E}' />
+    </worksheet>
+    <worksheet name='Sheet 8'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='12'>Total Oil Market Events</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_events]' derivation='Sum' name='[sum:total_events:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Events' datatype='integer' name='[total_events]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='left' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='text-align' data-class='subtotal' value='left' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-size' scope='rows' value='28' />
+            <format attr='text-align' value='left' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='14' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5A10382C-7037-4983-A67A-2863487A9E02}' />
+    </worksheet>
+    <worksheet name='Sheet 9'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='12'>Peak Event Day </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+            <column aggregation='Sum' caption='Weighted Event Score' datatype='integer' name='[Calculation_0210020359221252]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='5*[Military Conflict]&#13;&#10;+5*[Shipping Disruption]&#13;&#10;+4*[OPEC Policy]&#13;&#10;+4*[Sanctions]&#13;&#10;+2*[Market Fundamentals]&#13;&#10;+1*[Price Movement]' />
+            </column>
+            <column caption='Peak Event Day' datatype='string' name='[Calculation_0210020593020936]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_0210020359221252] = 156 THEN&#13;&#10;STR([date])&#13;&#10;END' />
+            </column>
+            <column datatype='integer' name='[Market Fundamentals]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Military Conflict]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[OPEC Policy]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Price Movement]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Sanctions]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Shipping Disruption]' role='measure' type='quantitative' />
+            <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0210020593020936]' derivation='None' name='[none:Calculation_0210020593020936:nk]' pivot='key' type='nominal' />
+            <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='left' />
+            <format attr='height' value='123' />
+            <format attr='width' value='401' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='left' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='14' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#faf5ea' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020593020936:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{55F2D190-B2D7-481A-B88C-03CE4C350616}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Oil Market Event Impact Dashboard</run>
+            <run>Æ&#10;</run>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>May-June(2026)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#faedc0' />
+        </style-rule>
+      </style>
+      <size maxheight='1100' maxwidth='1500' minheight='1100' minwidth='1500' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='final_tableau_dashboard_dataset(in)' name='federated.0wdqypt19povxe16qmfxu0uvkc7n' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0wdqypt19povxe16qmfxu0uvkc7n'>
+        <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+        <column-instance column='[date]' derivation='None' name='[none:date:qk]' pivot='key' type='quantitative' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98546' id='39' param='horz' type-v2='layout-flow' w='98934' x='533' y='727'>
+            <zone h='98546' id='37' type-v2='layout-basic' w='96801' x='533' y='727'>
+              <zone forceUpdate='true' h='15728' id='8' type-v2='text' w='96801' x='533' y='727'>
+                <formatted-text>
+                  <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>Impact of Market Events on Oil Prices</run>
+                  <run>Æ&#10;</run>
+                  <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>May-June(2026)</run>
+                  <run>Æ&#10;</run>
+                  <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>May–June 2026 was  also characterized by elevated geopolitical tensions in the Middle East, OPEC production policy developments, and supply-chain uncertainty surrounding the Strait of Hormuz, creating a unique environment to study the relationship between oil-market events and financial market reactions.</run>
+                  <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>Æ </run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='15636' id='9' param='horz' type-v2='layout-flow' w='20845' x='76489' y='16455'>
+                <zone h='15636' id='16' name='Sheet 13' w='20845' x='76489' y='16455'>
+                  <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='15636' id='11' name='Sheet 8' w='20212' x='533' y='16455'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='15636' id='12' name='Sheet 10' w='15527' x='20745' y='16455'>
+                <layout-cache fixed-size-h='87' type-h='fixed' type-w='fixed' />
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='15636' id='14' name='Sheet 9' w='17275' x='36272' y='16455'>
+                <layout-cache type-h='fixed' type-w='fixed' />
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='15636' id='15' name='Sheet 11' w='22942' x='53547' y='16455'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='33637' id='18' param='horz' type-v2='layout-flow' w='51001' x='46333' y='65636'>
+                <zone h='33637' id='28' name='Sheet 4' w='51001' x='46333' y='65636'>
+                  <layout-cache fixed-size-h='278' minwidth='260' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='33637' id='19' param='vert' type-v2='layout-flow' w='45800' x='533' y='65636'>
+                <zone h='33637' id='25' name='Sheet 3' w='45800' x='533' y='65636'>
+                  <layout-cache minheight='183' minwidth='167' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='33545' id='33' is-fixed='true' type-v2='layout-basic' w='96801' x='533' y='32091'>
+                <zone h='33545' id='20' param='horz' type-v2='layout-flow' w='45800' x='533' y='32091'>
+                  <zone h='33545' id='21' name='Sheet 2' w='45800' x='533' y='32091'>
+                    <layout-cache minwidth='178' type-h='fixed' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+                <zone h='33545' id='34' param='horz' type-v2='layout-flow' w='51001' x='46333' y='32091'>
+                  <zone h='33545' id='27' name='Sheet 3 (2)' w='51001' x='46333' y='32091'>
+                    <layout-cache has-max-size-h='true' has-max-size-w='true' maxheight='438' maxwidth='1220' minheight='438' minwidth='1220' type-h='scalable' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+            <zone fixed-size='32' h='98546' id='38' is-fixed='true' param='vert' type-v2='layout-flow' w='2133' x='97334' y='727' />
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='7545' id='23' name='Sheet 2' pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type-v2='color' w='10000' x='6133' y='48545' />
+        <zone fixed-size='720' h='19091' id='26' is-fixed='true' name='Sheet 3' pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type-v2='color' w='14733' x='5333' y='70636' />
+        <zone h='7000' id='40' name='Sheet 2' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]' type-v2='filter' values='database' w='16067' x='80400' y='818' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Oil Market Event Impact Dashboard</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>May-June(2026)</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='2300' minheight='2300' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='42' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98546' id='41' param='vert' type-v2='layout-flow' w='98934' x='533' y='727'>
+                <zone forceUpdate='true' h='15728' id='8' type-v2='text' w='96801' x='533' y='727'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>Impact of Market Events on Oil Prices</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='15'>May-June(2026)</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>May–June 2026 was  also characterized by elevated geopolitical tensions in the Middle East, OPEC production policy developments, and supply-chain uncertainty surrounding the Strait of Hormuz, creating a unique environment to study the relationship between oil-market events and financial market reactions.</run>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>Æ </run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='164' h='15636' id='11' is-fixed='true' name='Sheet 8' w='20212' x='533' y='16455'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='164' h='15636' id='12' is-fixed='true' name='Sheet 10' w='15527' x='20745' y='16455'>
+                  <layout-cache fixed-size-h='87' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='164' h='15636' id='14' is-fixed='true' name='Sheet 9' w='17275' x='36272' y='16455'>
+                  <layout-cache type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='164' h='15636' id='15' is-fixed='true' name='Sheet 11' w='22942' x='53547' y='16455'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='164' h='15636' id='16' is-fixed='true' name='Sheet 13' w='20845' x='76489' y='16455'>
+                  <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7000' id='40' name='Sheet 2' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]' type-v2='filter' values='database' w='16067' x='80400' y='818'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='33545' id='21' is-fixed='true' name='Sheet 2' w='45800' x='533' y='32091'>
+                  <layout-cache minwidth='178' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7545' id='23' name='Sheet 2' pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type-v2='color' w='10000' x='6133' y='48545'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='33545' id='27' is-fixed='true' name='Sheet 3 (2)' w='51001' x='46333' y='32091'>
+                  <layout-cache has-max-size-h='true' has-max-size-w='true' maxheight='438' maxwidth='1220' minheight='438' minwidth='1220' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='33637' id='25' is-fixed='true' name='Sheet 3' w='45800' x='533' y='65636'>
+                  <layout-cache minheight='183' minwidth='167' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='720' h='19091' id='26' name='Sheet 3' pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type-v2='color' w='14733' x='5333' y='70636'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='33637' id='28' is-fixed='true' name='Sheet 4' w='51001' x='46333' y='65636'>
+                  <layout-cache fixed-size-h='278' minwidth='260' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{664A4CB4-1163-458E-8E4E-A1161E1228F2}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 2'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#faedc0' />
+        </style-rule>
+      </style>
+      <size maxheight='1000' maxwidth='1400' minheight='1000' minwidth='1400' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='20400' id='22' is-fixed='true' type-v2='layout-basic' w='98858' x='571' y='78800'>
+            <zone h='20400' id='3' param='horz' type-v2='layout-flow' w='48000' x='571' y='78800'>
+              <zone forceUpdate='true' h='20400' id='12' type-v2='text' w='48000' x='571' y='78800'>
+                <formatted-text>
+                  <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Key Findings</run>
+                  <run>Æ&#10;</run>
+                  <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Military conflict dominated the news cycle and June 3 represented the peak geopolitical-risk day. However, the largest oil-price movement occurred on May 20 during a relatively low-event period. This suggests that oil markets react more strongly to the nature and significance of events than to the sheer volume of news flow.</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone h='20400' id='23' param='horz' type-v2='layout-flow' w='50858' x='48571' y='78800'>
+              <zone forceUpdate='true' h='20400' id='15' type-v2='text' w='50858' x='48571' y='78800'>
+                <formatted-text>
+                  <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Sources:</run>
+                  <run>Æ&#10;</run>
+                  <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>News Events</run>
+                  <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>: Event Registry</run>
+                  <run>Æ&#10;</run>
+                  <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Oil Prices and Energy Stock</run>
+                  <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>: YahooFinance</run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='70300' id='5' param='horz' type-v2='layout-flow' w='50850' x='48579' y='8500'>
+            <zone h='70300' id='10' name='Sheet 7' w='50850' x='48579' y='8500'>
+              <layout-cache minwidth='173' type-h='fixed' type-w='scalable' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone h='70300' id='6' param='vert' type-v2='layout-flow' w='48008' x='571' y='8500'>
+            <zone h='70300' id='7' name='Sheet 5' w='48008' x='571' y='8500'>
+              <layout-cache minheight='334' type-h='scalable' type-w='fixed' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone h='7700' id='16' param='horz' type-v2='layout-flow' w='98858' x='571' y='800'>
+            <zone forceUpdate='true' h='7700' id='17' type-v2='text' w='98858' x='571' y='800'>
+              <formatted-text>
+                <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='16'>Event Impact Analysis</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>Investigating the relationship between geopolitical event intensity, oil market volatility, and energy stock performance.</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='11200' id='8' name='Sheet 5' pane-specification-id='2' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020362162183:nk]' type-v2='color' w='18143' x='30071' y='25400' />
+        <zone h='14000' id='9' name='Sheet 5' pane-specification-id='2' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' type-v2='size' w='12714' x='20857' y='24900' />
+        <zone h='8500' id='11' name='Sheet 7' pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type-v2='color' w='24357' x='74857' y='62700' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1000' minheight='1000' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='25' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98400' id='24' param='vert' type-v2='layout-flow' w='98858' x='571' y='800'>
+                <zone forceUpdate='true' h='7700' id='17' type-v2='text' w='98858' x='571' y='800'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='16'>Event Impact Analysis</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11' italic='true'>Investigating the relationship between geopolitical event intensity, oil market volatility, and energy stock performance.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='70300' id='7' is-fixed='true' name='Sheet 5' w='48008' x='571' y='8500'>
+                  <layout-cache minheight='334' type-h='scalable' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='11200' id='8' name='Sheet 5' pane-specification-id='2' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020362162183:nk]' type-v2='color' w='18143' x='30071' y='25400'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='14000' id='9' name='Sheet 5' pane-specification-id='2' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' type-v2='size' w='12714' x='20857' y='24900'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='70300' id='10' is-fixed='true' name='Sheet 7' w='50850' x='48579' y='8500'>
+                  <layout-cache minwidth='173' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8500' id='11' name='Sheet 7' pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type-v2='color' w='24357' x='74857' y='62700'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='20400' id='12' type-v2='text' w='48000' x='571' y='78800'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Key Findings</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Military conflict dominated the news cycle and June 3 represented the peak geopolitical-risk day. However, the largest oil-price movement occurred on May 20 during a relatively low-event period. This suggests that oil markets react more strongly to the nature and significance of events than to the sheer volume of news flow.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='20400' id='15' type-v2='text' w='50858' x='48571' y='78800'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Sources:</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>News Events</run>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>: Event Registry</run>
+                    <run>Æ&#10;</run>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Oil Prices and Energy Stock</run>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>: YahooFinance</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{1E17830B-65DE-457E-B1D8-7E973A0E1C72}' />
+    </dashboard>
+  </dashboards>
+  <windows pres-mode='true' source-height='44'>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type='color' />
+            <card param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:date:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{369A6EC1-09FC-42A6-923A-53C65AB46502}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EC5B1289-E373-4732-A9BD-6D3CE59C2BC9}' />
+    </window>
+    <window class='worksheet' name='Sheet 3 (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7B000A6B-06B6-459C-84C8-BBF456989453}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{561F42C0-F218-430E-AE31-40FF5CA5BEB8}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[none:Calculation_0210020362162183:nk]' type='color' />
+            <card pane-specification-id='2' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[sum:total_events:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AB197BF9-0317-4722-BC5C-343B91B02E08}' />
+    </window>
+    <window class='worksheet' name='Sheet 7'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0wdqypt19povxe16qmfxu0uvkc7n].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7B4F092A-FBA4-47DB-8284-46C0ADAAEFEF}' />
+    </window>
+    <window class='worksheet' name='Sheet 8'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{6AD6E634-CC33-4C6D-B5B0-3F43BDB62CE2}' />
+    </window>
+    <window class='worksheet' name='Sheet 9'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A035EDD5-4BA9-45FC-84D8-05C7B17C3C0B}' />
+    </window>
+    <window class='worksheet' name='Sheet 10'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{59466C37-5EA7-4D31-B009-DEBDFB62CB2F}' />
+    </window>
+    <window class='worksheet' name='Sheet 11'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D3DD5A22-1CA3-4775-9E3F-D2B5321592EA}' />
+    </window>
+    <window class='worksheet' name='Sheet 13'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{281896BA-3422-4232-94D0-7981747D88D5}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 10'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 11'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 13'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 2'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 3'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 3 (2)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 4' />
+        <viewpoint name='Sheet 8'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 9'>
+          <zoom type='fit-width' />
+        </viewpoint>
+      </viewpoints>
+      <active id='28' />
+      <simple-id uuid='{8B29A307-8D83-4368-AB73-31CA3A31CE4B}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 2'>
+      <viewpoints>
+        <viewpoint name='Sheet 5'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 7'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{C092E86E-7217-4A62-AAA7-FFDB398BC92C}' />
+    </window>
+  </windows>
+</workbook>
